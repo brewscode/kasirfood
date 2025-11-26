@@ -1,17 +1,47 @@
-# kasirfood
+# 🧾 KasirFood — Aplikasi Kasir UMKM, Cafe & Minimarket (Mobile)
 
-A new Flutter project.
+KasirFood adalah aplikasi kasir modern berbasis Android yang dirancang untuk UMKM seperti cafe, warmindo, restoran, laundry, hingga minimarket.  
+Aplikasi ini mendukung **multi-variasi produk**, **topping**, serta **cetak struk Bluetooth printer**.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Fitur Utama
 
-A few resources to get you started if this is your first Flutter project:
+### 🔥 Manajemen Produk
+- Produk makanan, minuman, barang retail, hingga jasa
+- Multi-variant (ukuran, rasa, level pedas, dll)
+- Topping dengan harga tambahan
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 🛒 Transaksi Kasir
+- Keranjang dinamis (add/remove/update)
+- Checkout cepat
+- Hitung total otomatis
+- Cetak struk via Bluetooth printer
+- Penyimpanan transaksi lokal
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# kasirfood" 
+### 📊 Dashboard
+- Pendapatan hari ini dan bulanan
+- Ringkasan transaksi
+
+### 🖨️ Cetak Struk Bluetooth
+- Scan printer cepat
+- Auto stop scanning saat device ditemukan
+- Template struk custom dengan setting informasi toko
+
+### 💾 Penyimpanan Lokal
+- Database SQLite (local)
+- Cepat, ringan, dan tanpa koneksi internet
+
+---
+
+## 🛠️ Teknologi yang Digunakan
+
+| Bagian | Teknologi |
+|-------|-----------|
+| Framework | Flutter 3.x |
+| Mobile | Android |
+| Database | SQLite |
+| State Management | Riverpod 3.x |
+| Printer | flutter_bluetooth_printer |
+| UI | Material 3 + custom component |
+
